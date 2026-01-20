@@ -2,6 +2,6 @@ function cekNama() {
     console.log('sedang mengetik');
 }
 
-function clickButton() {
+function tampilkanBiodata() {
   alert('biodata terkirim')
 }
